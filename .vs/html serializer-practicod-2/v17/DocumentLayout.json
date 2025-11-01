@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|c:\\users\\user1\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\cshrap.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|solutionrelative:html serializer-practicod-2\\cshrap.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|c:\\users\\user1\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\htmlelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|solutionrelative:html serializer-practicod-2\\htmlelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|c:\\users\\user1\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|solutionrelative:html serializer-practicod-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|c:\\users\\user1\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\htmltreebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|solutionrelative:html serializer-practicod-2\\htmltreebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|c:\\users\\user1\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\htmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|solutionrelative:html serializer-practicod-2\\htmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|c:\\users\\user1\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\htmlqueryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|solutionrelative:html serializer-practicod-2\\htmlqueryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|c:\\users\\user1\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\selector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{774DEEEC-B9CC-40D1-BADE-966D71A6F065}|html serializer-practicod-2\\html serializer-practicod-2.csproj|solutionrelative:html serializer-practicod-2\\selector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "cshrap.gitignore",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\cshrap.gitignore",
+              "RelativeDocumentMoniker": "html serializer-practicod-2\\cshrap.gitignore",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\cshrap.gitignore",
+              "RelativeToolTip": "html serializer-practicod-2\\cshrap.gitignore",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-01T19:51:31.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HtmlQueryExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\HtmlQueryExtensions.cs",
+              "RelativeDocumentMoniker": "html serializer-practicod-2\\HtmlQueryExtensions.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\HtmlQueryExtensions.cs",
+              "RelativeToolTip": "html serializer-practicod-2\\HtmlQueryExtensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:30:16.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Selector.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\Selector.cs",
+              "RelativeDocumentMoniker": "html serializer-practicod-2\\Selector.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\Selector.cs",
+              "RelativeToolTip": "html serializer-practicod-2\\Selector.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAwwAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:29:04.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HtmlTreeBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\HtmlTreeBuilder.cs",
+              "RelativeDocumentMoniker": "html serializer-practicod-2\\HtmlTreeBuilder.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\HtmlTreeBuilder.cs",
+              "RelativeToolTip": "html serializer-practicod-2\\HtmlTreeBuilder.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAGMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:28:20.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HtmlHelper.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\HtmlHelper.cs",
+              "RelativeDocumentMoniker": "html serializer-practicod-2\\HtmlHelper.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\HtmlHelper.cs",
+              "RelativeToolTip": "html serializer-practicod-2\\HtmlHelper.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAAABYAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:26:38.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HtmlElement.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\HtmlElement.cs",
+              "RelativeDocumentMoniker": "html serializer-practicod-2\\HtmlElement.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\HtmlElement.cs",
+              "RelativeToolTip": "html serializer-practicod-2\\HtmlElement.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAcAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:25:18.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\Program.cs",
+              "RelativeDocumentMoniker": "html serializer-practicod-2\\Program.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\html serializer-practicod-2\\html serializer-practicod-2\\Program.cs",
+              "RelativeToolTip": "html serializer-practicod-2\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAqwAgAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:24:37.798Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

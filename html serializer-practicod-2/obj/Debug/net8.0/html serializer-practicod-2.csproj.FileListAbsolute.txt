@@ -1,0 +1,16 @@
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\bin\Debug\net8.0\html serializer-practicod-2.exe
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\bin\Debug\net8.0\html serializer-practicod-2.deps.json
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\bin\Debug\net8.0\html serializer-practicod-2.runtimeconfig.json
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\bin\Debug\net8.0\html serializer-practicod-2.dll
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\bin\Debug\net8.0\html serializer-practicod-2.pdb
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\obj\Debug\net8.0\html serializer-practicod-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\obj\Debug\net8.0\html serializer-practicod-2.AssemblyInfoInputs.cache
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\obj\Debug\net8.0\html serializer-practicod-2.AssemblyInfo.cs
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\obj\Debug\net8.0\html serializer-practicod-2.csproj.CoreCompileInputs.cache
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\obj\Debug\net8.0\html serializer-practicod-2.dll
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\obj\Debug\net8.0\refint\html serializer-practicod-2.dll
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\obj\Debug\net8.0\html serializer-practicod-2.pdb
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\obj\Debug\net8.0\html serializer-practicod-2.genruntimeconfig.cache
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\obj\Debug\net8.0\ref\html serializer-practicod-2.dll
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\bin\Debug\net8.0\HtmlTags.json
+C:\Users\user1\Documents\תכנות\פרקטיקוד\html serializer-practicod-2\html serializer-practicod-2\bin\Debug\net8.0\HtmlVoidTags.json

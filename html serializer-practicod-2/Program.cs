@@ -8,7 +8,7 @@ async Task<string> LoadAsync(string url)
     response.EnsureSuccessStatusCode();
     return await response.Content.ReadAsStringAsync();
 }
-Console.WriteLine("Hello, World!");
+
 
 var html = await LoadAsync("https://learn.malkabruk.co.il"); 
 

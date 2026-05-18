@@ -9,10 +9,7 @@ namespace html_serializer_practicod_2
 {
     public class Selector
     {
-       
 
-
-    
         public string TagName { get; set; }
         public string Id { get; set; }
         public List<string> Classes { get; set; } = new();
